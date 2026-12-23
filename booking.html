@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Trip | Delulu Travels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">DeluluTravels</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="booking.html" class="active">Book a Trip</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Book Your Fictional Trip</h1>
+    <p>Fill out the form below to reserve your portal ticket. No real money or passport required.</p>
+
+    <form id="booking-form" class="form">
+      <div class="form-group">
+        <label for="name">Traveler Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="destination">Select Destination</label>
+        <select id="destination">
+          <option>Asakusa &amp; Butterfly Mansion (Demon Slayer)</option>
+          <option>Blue Lock Training Facility (Blue Lock)</option>
+          <option>Latveria (Avengers: Doomsday)</option>
+          <option>Derry, Maine (IT)</option>
+          <option>The Secret Island Resort (Squid Game)</option>
+          <option>Seoul Boxing Gym District (Bloodhounds)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="date">Departure Date</label>
+        <input type="date" id="date" required>
+      </div>
+
+      <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+
+    <p id="confirmation" style="display: none; margin-top: 1rem;">
+      Portal ticket reserved! Pack your snacks—this is a fictional booking, so no real trip is scheduled.
+    </p>
+  </main>
+
+  <footer>
+    <p>Delulu Travels — A Fictional Project for Hack Club</p>
+  </footer>
+
+  <script>
+    document.getElementById("booking-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("confirmation").style.display = "block";
+    });
+  </script>
+</body>
+</html>
