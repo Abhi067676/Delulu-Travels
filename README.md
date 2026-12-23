@@ -1,4 +1,4 @@
-Delulu Travels
+ DELULU TRAVELS
 
 A fake travel agency website built with HTML and CSS for a Hack Club workshop. It lets visitors browse fictional trips inspired by anime, movies, and series, read character reviews, and submit a mock booking.
 
